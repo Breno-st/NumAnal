@@ -1,0 +1,9 @@
+# Course statements, papers and books are not redistributed
+*.pdf
+*.rar
+*.zip
+# Notebook and editor byproducts
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
+.DS_Store
